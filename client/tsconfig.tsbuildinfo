@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/db.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/newtaskform.tsx","./src/components/syncindicator.tsx","./src/components/taskboard.tsx","./src/components/taskcard.tsx","./src/sync/actions.ts","./src/sync/syncengine.ts","./src/sync/usesyncstatus.ts"],"version":"5.9.3"}
